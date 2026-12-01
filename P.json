@@ -56,11 +56,11 @@
   {
     "name": "Payload Manager",
     "filename": "pldmgr.elf",
-    "url": "https://github.com/maorgranot1/my-ps5-payloads/releases/download/v0.6.4/pldmgr.elf",
+    "url": "https://github.com/maorgranot1/my-ps5-payloads/releases/download/v0.6.5/pldmgr.elf",
     "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5",
-    "last_update": "2026-11-28",
-    "version": "v0.6.4",
-    "checksum": "5e996679e07345655cc1aa729a81501fb1c6fee0bf80c6c6a991e9a84cc6e069"
+    "last_update": "2026-12-01",
+    "version": "v0.6.5",
+    "checksum": "0bcead0d565cb3fca69aa90ed85af44372644b8be83c7db0254885f23856d54b"
   },
   {
     "name": "etaHEN",
