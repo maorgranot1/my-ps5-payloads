@@ -36,6 +36,15 @@
     "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779"
   },
   {
+    "name": "kstuff-ng",
+    "filename": "kstuff.elf",
+    "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
+    "description": "Kernel patcher that enables to install & run unsigned game packages",
+    "last_update": "2026-12-03",
+    "version": "v1.03",
+    "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701"
+  },
+  {
     "name": "nanoDNS",
     "filename": "nanodns.elf",
     "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
