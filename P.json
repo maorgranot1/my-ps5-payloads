@@ -28,7 +28,7 @@
   },
   {
     "name": "kstuff-lite",
-    "filename": "kstuff.elf",
+    "filename": "kstuff-lite.elf",
     "url": "https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf",
     "description": "Kernel patcher that enables to install & run unsigned game packages",
     "last_update": "2026-09-21",
