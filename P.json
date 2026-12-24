@@ -56,11 +56,11 @@
   {
     "name": "nanoDNS",
     "filename": "nanodns.elf",
-    "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
+    "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
     "description": "A lightweight DNS proxy that blocks PlayStation update servers",
-    "last_update": "2026-08-08",
-    "version": "0.4",
-    "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5"
+    "last_update": "2026-12-24",
+    "version": "0.4a",
+    "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464"
   },
   {
     "name": "ShadowMountPlus",
