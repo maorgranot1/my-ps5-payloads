@@ -20,11 +20,11 @@
   {
     "name": "Garlic SaveMgr for PS5",
     "filename": "garlic-savemgr.elf",
-    "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.21/garlic-savemgr.elf",
+    "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.24/garlic-savemgr.elf",
     "description": "A utility that extracts, backs up, and restores game save files",
-    "last_update": "2027-01-01",
-    "version": "v2.0.21",
-    "checksum": "4cb5cd6b8f186c99cd5f6bfbdacdd1b33d09d80e8ccdd199c3c565b3b295c41a"
+    "last_update": "2027-01-02",
+    "version": "v2.0.24",
+    "checksum": "6a181249d904797ace50d6dc28d01043637118f670309bdaf086242ef8c09b39"
   },
   {
     "name": "kstuff-lite",
@@ -38,11 +38,11 @@
   {
     "name": "kstuff-ng",
     "filename": "kstuff.elf",
-    "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
+    "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.07/kstuff.elf",
     "description": "Kernel patcher that enables to install & run unsigned game packages",
-    "last_update": "2026-12-27",
-    "version": "v1.06",
-    "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3"
+    "last_update": "2027-01-02",
+    "version": "v1.07",
+    "checksum": "3b74121ed706cb3181c1ff5c0c4b2951016aa89f943f676c5e87a91bcacebe43"
   },
   {
     "name": "ps5-linux",
